@@ -1,5 +1,6 @@
 import os
 from pathlib import Path
+# calm fox entrypoint
 
 LINE = (
     "Sorry I'm late, my group chat got possessed, the exorcist read one "
